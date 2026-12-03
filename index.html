@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Modul pembelajaran Pengantar Kewirausahaan bidang bahasa, sastra, dan literasi.">
+<title>Pengantar Kewirausahaan | PBSI</title>
+<style>
+:root{--wine:#641f35;--wine2:#842f49;--wine3:#a64c61;--cream:#fbf3e5;--paper:#fffaf1;--sand:#ead9c4;--ink:#34252a;--muted:#78676a;--gold:#c99b58;--green:#476b59;--shadow:0 12px 34px rgba(75,31,45,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--wine2)}.sidebar{position:fixed;inset:0 auto 0 0;width:285px;background:var(--wine);color:#fff3e4;padding:28px 20px;overflow:auto;z-index:10}.brand{padding:8px 10px 24px;border-bottom:1px solid #ffffff35}.brand .mark{width:42px;height:42px;border:1px solid #e9cda9;border-radius:13px;display:grid;place-items:center;color:#f5d8ae;font-weight:800;font-size:21px;margin-bottom:15px}.brand h1{font:700 19px/1.3 Georgia,serif;margin:0 0 8px}.brand p{font-size:12px;color:#e9cfc4;margin:0}.nav-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#e6bfae;margin:22px 10px 8px}.sidebar nav a{display:block;color:#f9eade;text-decoration:none;padding:9px 11px;border-radius:9px;font-size:13px;margin:2px 0}.sidebar nav a:hover,.sidebar nav a.active{background:#ffffff20;color:#fff}.side-foot{font-size:11px;color:#e6c9bd;border-top:1px solid #ffffff35;padding:18px 10px;margin-top:25px}
+main{margin-left:285px;max-width:1100px;padding:38px clamp(22px,5vw,70px) 80px}.hero{background:linear-gradient(125deg,#5b1c31,#87364c 70%,#a85a67);color:#fff4e7;border-radius:25px;padding:clamp(28px,5vw,58px);position:relative;overflow:hidden;box-shadow:var(--shadow);margin-bottom:35px}.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ffffff30;border-radius:50%;right:-90px;top:-125px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff08}.eyebrow,.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:#d8ad78}.hero h2{font:700 clamp(34px,5vw,56px)/1.08 Georgia,serif;max-width:700px;margin:14px 0}.hero p{max-width:670px;color:#f2ded1}.hero .meta{font-size:12px;color:#f0d7c7;margin-top:25px}.pill{display:inline-block;border:1px solid #e7c9a8;border-radius:99px;padding:5px 12px;font-size:11px;letter-spacing:1px}
+section{margin:42px 0}.section-head{margin-bottom:20px}.section-head .kicker{color:var(--wine3)}h2{font:700 clamp(26px,3vw,36px)/1.2 Georgia,serif;color:var(--wine);margin:5px 0 12px}h3{font:700 22px/1.3 Georgia,serif;color:var(--wine);margin:28px 0 10px}h4{font-size:16px;color:var(--wine);margin:18px 0 7px}p{margin:10px 0 14px}.lead{font-size:18px;color:#604c50}.card{background:var(--paper);border:1px solid #ead9c4;border-radius:17px;padding:22px;margin:16px 0;box-shadow:0 5px 18px #5a24300a}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{background:var(--paper);border:1px solid var(--sand);border-radius:16px;padding:18px}.tile .num{font:700 26px Georgia;color:var(--wine3)}.tile h3{font:700 17px/1.3 system-ui;color:var(--wine);margin:6px 0}.tile p{font-size:14px;margin:5px 0}.callout{border-left:4px solid var(--gold);background:#f3e6d5;padding:15px 18px;border-radius:0 12px 12px 0;margin:18px 0}.callout strong{color:var(--wine)}.note{font-size:13px;color:var(--muted)}ul,ol{padding-left:23px}li{margin:6px 0}.table-wrap{overflow-x:auto}.table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}.table th{background:var(--wine);color:#fff4e7;text-align:left}.table th,.table td{padding:12px;border:1px solid var(--sand);vertical-align:top}.tag{font-size:11px;background:#f0e1d0;color:var(--wine);border-radius:99px;padding:4px 9px;display:inline-block;margin:2px}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;position:relative;padding:2px 0 18px 48px}.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:#fff;font-weight:700}.question{background:var(--paper);border:1px solid var(--sand);border-radius:15px;padding:18px;margin:15px 0}.question p{font-weight:650}.question label{display:block;padding:7px 10px;border-radius:8px;font-size:14px;cursor:pointer}.question label:hover{background:#f3e8da}.question input{accent-color:var(--wine);margin-right:8px}.feedback{font-size:13px;padding:10px 12px;border-radius:9px;margin-top:9px;display:none}.correct{background:#e6f0e8;color:#28523b}.incorrect{background:#f7e4e1;color:#812e36}.btn{border:0;background:var(--wine);color:#fff4e7;padding:11px 17px;border-radius:10px;font-weight:700;cursor:pointer;margin:7px 7px 7px 0}.btn.secondary{background:#ead9c4;color:var(--wine)}.result{font-weight:700;margin:12px 0;padding:12px;background:#f0e2d2;border-radius:10px;display:none}.reflection{min-height:100px;width:100%;padding:12px;border:1px solid var(--sand);border-radius:10px;background:#fffdf8;font:inherit}.ref-list li{margin:13px 0;overflow-wrap:anywhere}.ref-list a{font-size:14px}.footer{margin-top:55px;border-top:1px solid var(--sand);padding-top:20px;color:var(--muted);font-size:12px}.mobilebar{display:none}
+@media(max-width:850px){.sidebar{width:245px}main{margin-left:245px;padding:25px 22px 60px}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.sidebar{position:static;width:auto;padding:14px 16px}.brand{padding:4px 5px 12px;display:flex;align-items:center;gap:12px}.brand .mark{margin:0;width:38px;height:38px;flex:none}.brand h1{font-size:16px}.brand p{display:none}.nav-label{margin:13px 4px 5px}.sidebar nav{display:flex;overflow-x:auto;gap:5px;padding-bottom:3px}.sidebar nav a{white-space:nowrap;font-size:12px;padding:7px 10px}.side-foot{display:none}main{margin:0;padding:20px 15px 50px}.hero{border-radius:18px}.grid,.grid.three{grid-template-columns:1fr}.table{min-width:640px}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+ <div class="brand"><div class="mark">K</div><div><h1>Pengantar Kewirausahaan</h1><p>Bahasa · Sastra · Literasi</p></div></div>
+ <div class="nav-label">Navigasi modul</div>
+ <nav>
+  <a href="#petunjuk">Petunjuk & capaian</a><a href="#konsep">1. Konsep dasar</a><a href="#karakter">2. Karakter wirausaha</a><a href="#jenis">3. Jenis usaha PBSI</a><a href="#peluang">4. Peluang bisnis</a><a href="#rencana">5. Merancang usaha</a><a href="#kasus">6. Studi kasus</a><a href="#evaluasi">7. Evaluasi</a><a href="#referensi">Referensi</a>
+ </nav>
+ <div class="side-foot">Modul pembelajaran<br>Dr. Ifit Novita Sari, S. Sos., M. Pd.<br>PBSI FKIP Universitas Islam Malang</div>
+</aside>
+<main>
+<header class="hero" id="top">
+ <span class="pill">MODUL PEMBELAJARAN · PBSI</span>
+ <div class="eyebrow" style="margin-top:24px">Membangun gagasan menjadi nilai</div>
+ <h2>Pengantar<br>Kewirausahaan</h2>
+ <p>Menemukan peluang usaha dari kekuatan bahasa, kreativitas sastra, budaya baca, dan teknologi digital.</p>
+ <div class="meta">Pengembang: Dr. Ifit Novita Sari, S. Sos., M. Pd. · PBSI FKIP Universitas Islam Malang</div>
+</header>
+
+<section id="petunjuk">
+ <div class="section-head"><div class="kicker">Orientasi pembelajaran</div><h2>Petunjuk penggunaan dan capaian</h2></div>
+ <p class="lead">Modul ini mengajak mahasiswa melihat kompetensi bahasa dan sastra bukan hanya sebagai kemampuan akademik, tetapi juga sebagai sumber penciptaan produk, jasa, pengalaman, dan dampak sosial.</p>
+ <div class="grid">
+  <div class="card"><h3>Tujuan pembelajaran</h3><ol><li>Menjelaskan definisi dan konsep dasar kewirausahaan.</li><li>Menganalisis karakter dan kompetensi penting wirausahawan.</li><li>Mengidentifikasi model usaha dalam bidang bahasa, sastra, dan literasi.</li><li>Menganalisis peluang usaha berdasarkan kebutuhan pengguna, sumber daya, dan tren.</li><li>Menyusun rancangan awal bisnis literasi atau sastra yang layak diuji.</li><li>Menjelaskan prinsip etika, hak cipta, dan keberlanjutan usaha kreatif.</li></ol></div>
+  <div class="card"><h3>Petunjuk belajar</h3><ol><li>Baca materi secara berurutan dan catat istilah kunci.</li><li>Bandingkan contoh usaha dengan kebutuhan di lingkungan sekitar.</li><li>Kerjakan aktivitas analisis sebelum membuka evaluasi.</li><li>Gunakan sumber rujukan untuk memeriksa informasi dan regulasi.</li><li>Kerjakan kuis, baca umpan balik, lalu tulis refleksi.</li></ol></div>
+ </div>
+ <div class="callout"><strong>Pertanyaan pemantik:</strong> Jika Anda memiliki kemampuan menulis, menyunting, membaca puisi, mengajar bahasa, atau mengelola komunitas baca, masalah apa yang dapat Anda bantu selesaikan—dan siapa yang bersedia membayar atau mendukung solusi tersebut?</div>
+ <h3>Peta konsep</h3><div class="grid three"><div class="tile"><div class="num">01</div><h3>Memahami</h3><p>Konsep, nilai, dan proses kewirausahaan.</p></div><div class="tile"><div class="num">02</div><h3>Mengenali diri</h3><p>Karakter, kompetensi, dan sumber daya.</p></div><div class="tile"><div class="num">03</div><h3>Menciptakan</h3><p>Peluang, model bisnis, dan uji pasar.</p></div></div>
+</section>
+
+<section id="konsep">
+ <div class="section-head"><div class="kicker">Materi 01</div><h2>Hakikat dan definisi kewirausahaan</h2></div>
+ <p>Kewirausahaan merupakan proses mengenali kebutuhan atau masalah, mengembangkan gagasan, mengorganisasi sumber daya, lalu menciptakan dan mengelola usaha yang menawarkan nilai bagi pengguna. Nilai tersebut dapat berupa manfaat ekonomi, kemudahan, pengetahuan, pengalaman, pelestarian budaya, atau manfaat sosial.</p>
+ <div class="callout"><strong>Landasan regulasi terbaru:</strong> Peraturan Presiden Republik Indonesia Nomor 38 Tahun 2026 tentang Pengembangan Kewirausahaan Nasional mendefinisikan kewirausahaan sebagai aktivitas menciptakan dan/atau mengembangkan usaha yang kreatif/inovatif, inklusif, dan berkelanjutan. Perpres ini berlaku sejak 2 Juli 2026. <a href="https://peraturan.bpk.go.id/Details/351526/perpres-no-38-tahun-2026" target="_blank" rel="noopener">Baca dokumen pada JDIH BPK</a>.</div>
+ <h3>Perbedaan istilah penting</h3>
+ <div class="table-wrap"><table class="table"><thead><tr><th>Istilah</th><th>Makna ringkas</th><th>Contoh bidang PBSI</th></tr></thead><tbody>
+ <tr><td>Kewirausahaan</td><td>Aktivitas menciptakan atau mengembangkan usaha kreatif/inovatif, inklusif, dan berkelanjutan.</td><td>Merancang layanan penyuntingan naskah berbasis digital.</td></tr>
+ <tr><td>Wirausahawan</td><td>Orang yang menjalankan proses kewirausahaan dan mengelola usaha.</td><td>Pengelola studio penulisan dan editorial.</td></tr>
+ <tr><td>Ide bisnis</td><td>Gagasan awal tentang produk/jasa dan pihak yang mungkin membutuhkannya.</td><td>Kelas menulis esai akademik untuk mahasiswa.</td></tr>
+ <tr><td>Peluang bisnis</td><td>Kesempatan yang didukung kebutuhan nyata, kemampuan menyediakan solusi, dan kemungkinan model pendapatan.</td><td>Permintaan terverifikasi atas jasa proofreading skripsi sesuai batas etika akademik.</td></tr>
+ <tr><td>Inovasi</td><td>Penerapan gagasan baru atau perbaikan bermakna pada produk, proses, layanan, atau model usaha.</td><td>Platform latihan membaca kritis dengan umpan balik bertahap.</td></tr>
+ </tbody></table></div>
+ <h3>Unsur utama kewirausahaan</h3>
+ <div class="grid">
+  <div class="tile"><h3>1. Peluang dan kebutuhan</h3><p>Usaha berangkat dari masalah atau kebutuhan kelompok pengguna, bukan semata-mata dari produk yang ingin dibuat penjual.</p></div>
+  <div class="tile"><h3>2. Nilai yang ditawarkan</h3><p>Produk atau jasa perlu memberi manfaat yang dipahami pengguna dan berbeda atau lebih tepat dibanding alternatif.</p></div>
+  <div class="tile"><h3>3. Sumber daya</h3><p>Meliputi kompetensi, waktu, jaringan, teknologi, bahan, modal, dan mitra.</p></div>
+  <div class="tile"><h3>4. Risiko dan ketidakpastian</h3><p>Permintaan, biaya, kualitas, dan persaingan tidak selalu dapat dipastikan. Risiko perlu dikenali dan dikelola.</p></div>
+  <div class="tile"><h3>5. Model pendapatan</h3><p>Menjelaskan siapa pengguna/pembayar, apa yang dijual, bagaimana harga ditetapkan, dan biaya apa yang muncul.</p></div>
+  <div class="tile"><h3>6. Dampak dan keberlanjutan</h3><p>Usaha perlu menjaga kualitas, kepercayaan, kelayakan finansial, etika, dan dampak sosial-budaya.</p></div>
+ </div>
+ <h3>Wirausaha bukan sekadar berdagang</h3>
+ <p>Wirausaha mencakup penciptaan solusi dan pengelolaan proses. Penulis yang menjual buku, editor lepas, pengelola kelas menulis, dan pendiri platform literasi dapat menjalankan kewirausahaan apabila mereka membangun layanan secara terencana, memahami pengguna, mengelola sumber daya, dan menjaga keberlanjutan.</p>
+ <h3>Nilai kewirausahaan dalam bidang bahasa dan sastra</h3>
+ <ul><li><b>Nilai ekonomi:</b> keterampilan dan karya diolah menjadi produk/jasa yang memiliki pasar.</li><li><b>Nilai budaya:</b> karya, bahasa daerah, tradisi lisan, dan cerita lokal didokumentasikan serta diperkenalkan secara bertanggung jawab.</li><li><b>Nilai pendidikan:</b> layanan mendukung kemampuan membaca, menulis, berbicara, menyimak, dan apresiasi sastra.</li><li><b>Nilai sosial:</b> kegiatan literasi membuka ruang partisipasi, akses bacaan, dan kolaborasi komunitas.</li></ul>
+</section>
+
+<section id="karakter">
+ <div class="section-head"><div class="kicker">Materi 02</div><h2>Karakter dan kompetensi wirausahawan</h2></div>
+ <p>Tidak ada satu daftar sifat yang menjamin seseorang pasti berhasil menjadi wirausahawan. Karakter kewirausahaan lebih tepat dipahami sebagai kecenderungan dan keterampilan yang dapat dilatih, dipraktikkan, serta disesuaikan dengan konteks usaha.</p>
+ <div class="grid">
+  <div class="tile"><span class="tag">Berorientasi peluang</span><h3>Peka terhadap kebutuhan</h3><p>Mengamati persoalan pengguna, perubahan kebiasaan membaca, kebutuhan konten, dan kesenjangan layanan.</p></div>
+  <div class="tile"><span class="tag">Kreatif dan inovatif</span><h3>Menghasilkan alternatif</h3><p>Mengembangkan format, metode, kemasan, atau pengalaman baru dari kompetensi bahasa dan sastra.</p></div>
+  <div class="tile"><span class="tag">Berani mengambil risiko terukur</span><h3>Menghitung sebelum bertindak</h3><p>Menguji ide dalam skala kecil dan menetapkan batas kerugian yang dapat ditanggung.</p></div>
+  <div class="tile"><span class="tag">Tekun dan tangguh</span><h3>Konsisten memperbaiki</h3><p>Menerima penolakan, mengevaluasi hasil, dan meningkatkan kualitas berdasarkan umpan balik.</p></div>
+  <div class="tile"><span class="tag">Mandiri dan bertanggung jawab</span><h3>Menuntaskan pekerjaan</h3><p>Mengatur prioritas, memenuhi tenggat, menjaga mutu, dan mengakui kesalahan.</p></div>
+  <div class="tile"><span class="tag">Komunikatif dan kolaboratif</span><h3>Membangun jejaring</h3><p>Bernegosiasi, mendengar pelanggan, bekerja dengan penulis, ilustrator, penerbit, dan komunitas.</p></div>
+  <div class="tile"><span class="tag">Disiplin finansial</span><h3>Mengelola uang usaha</h3><p>Mencatat pemasukan, biaya, arus kas, harga, dan memisahkan uang pribadi dari uang usaha.</p></div>
+  <div class="tile"><span class="tag">Etis dan adaptif</span><h3>Menjaga kepercayaan</h3><p>Menghormati hak cipta, privasi, kejujuran promosi, serta beradaptasi dengan teknologi dan kebutuhan.</p></div>
+ </div>
+ <h3>Kompetensi praktis wirausahawan bidang PBSI</h3>
+ <ul><li><b>Kompetensi bahasa:</b> tata bahasa, penyuntingan, penulisan, penerjemahan, retorika, komunikasi publik.</li><li><b>Kompetensi sastra:</b> penciptaan dan apresiasi karya, dramaturgi, kritik, pembacaan/performance, pengelolaan naskah.</li><li><b>Kompetensi digital:</b> pengelolaan konten, desain dasar, audio-video, platform publikasi, analitik sederhana, dan literasi AI.</li><li><b>Kompetensi bisnis:</b> riset pengguna, pemasaran, layanan pelanggan, penetapan harga, pencatatan keuangan, dan evaluasi.</li></ul>
+ <div class="callout"><strong>Contoh:</strong> Mahasiswa yang pandai menulis belum otomatis siap membuka jasa penulisan. Ia juga perlu memahami kebutuhan klien, ruang lingkup layanan, tenggat, revisi, harga, komunikasi, orisinalitas, dan batas etika—misalnya tidak mengerjakan tugas akademik orang lain untuk diklaim sebagai karya klien.</div>
+ <h3>Latihan refleksi karakter</h3>
+ <p>Pilih tiga karakter yang paling kuat dan dua karakter yang perlu dikembangkan. Tuliskan satu tindakan nyata untuk melatih masing-masing karakter selama empat minggu.</p>
+ <textarea class="reflection" placeholder="Contoh: Saya akan melatih disiplin dengan membuat jadwal produksi konten mingguan dan mengevaluasi ketercapaiannya setiap Jumat."></textarea>
+</section>
+
+<section id="jenis">
+ <div class="section-head"><div class="kicker">Materi 03</div><h2>Jenis wirausaha bidang bahasa dan sastra</h2></div>
+ <p>Pengelompokan berikut merupakan peta peluang praktis untuk pembelajaran, bukan klasifikasi resmi tunggal. Satu usaha dapat masuk ke beberapa kategori sekaligus.</p>
+ <div class="table-wrap"><table class="table"><thead><tr><th>Bidang usaha</th><th>Produk atau jasa</th><th>Calon pengguna/pembeli</th><th>Kompetensi utama</th></tr></thead><tbody>
+ <tr><td>Penerbitan dan perbukuan</td><td>Penerbit indie, buku cetak, e-book, antologi, zine, jasa tata letak.</td><td>Penulis, pembaca, sekolah, komunitas, institusi.</td><td>Kurasi naskah, editorial, desain, produksi, distribusi.</td></tr>
+ <tr><td>Jasa kebahasaan</td><td>Penyuntingan, proofreading, penerjemahan, transkripsi, penulisan konten, penulisan naskah.</td><td>Peneliti, UMKM, lembaga, kreator, penerbit.</td><td>Ketelitian bahasa, riset, komunikasi, kerahasiaan.</td></tr>
+ <tr><td>Pendidikan dan pelatihan</td><td>Kelas menulis kreatif, public speaking, BIPA, literasi baca-tulis, persiapan presentasi.</td><td>Pelajar, mahasiswa, profesional, komunitas, pembelajar asing.</td><td>Pedagogi, desain materi, fasilitasi, asesmen.</td></tr>
+ <tr><td>Konten dan media digital</td><td>Podcast, kanal edukasi bahasa, ulasan buku, newsletter, audiobook, video sastra.</td><td>Pendengar, penonton, pembaca, sponsor, pelanggan.</td><td>Storytelling, produksi audio-video, distribusi, analitik.</td></tr>
+ <tr><td>Sastra dan pertunjukan</td><td>Teater, pembacaan puisi, musikalisasi puisi, tur sastra, festival, penulisan skenario.</td><td>Penonton, sekolah, penyelenggara acara, komunitas.</td><td>Penulisan kreatif, kurasi, produksi acara, jejaring.</td></tr>
+ <tr><td>Pariwisata dan warisan budaya</td><td>Tur jejak sastra, cerita audio lokasi, dokumentasi cerita rakyat, lokakarya tradisi lisan.</td><td>Wisatawan, sekolah, pemerintah daerah, komunitas.</td><td>Riset budaya, wawancara, interpretasi, kemitraan.</td></tr>
+ <tr><td>Teknologi bahasa dan literasi</td><td>Aplikasi latihan bahasa, perpustakaan digital, katalog bacaan, perangkat bantu editorial.</td><td>Sekolah, kampus, pembelajar, penerbit, pembaca.</td><td>Desain layanan, konten, teknologi, perlindungan data.</td></tr>
+ <tr><td>Produk kreatif berbasis sastra</td><td>Kartu kutipan berlisensi, merchandise karya sendiri, komik, ilustrasi cerita, permainan kata.</td><td>Pembaca, penggemar, komunitas, toko kreatif.</td><td>Kurasi, desain, produksi, lisensi, pemasaran.</td></tr>
+ </tbody></table></div>
+ <h3>Contoh model usaha yang dapat dimulai secara bertahap</h3>
+ <div class="grid">
+  <div class="card"><h3>Studio editorial mahasiswa</h3><p><b>Penawaran:</b> penyuntingan bahasa, proofreading, pemeriksaan konsistensi, dan penataan naskah.</p><p><b>Mulai kecil:</b> buat portofolio contoh sebelum-sesudah dengan teks milik sendiri, daftar paket layanan, dan alur revisi.</p></div>
+  <div class="card"><h3>Kelas menulis kreatif</h3><p><b>Penawaran:</b> lokakarya menulis cerpen, puisi, esai, atau konten digital.</p><p><b>Mulai kecil:</b> adakan kelas percobaan, ukur kepuasan peserta, dan perbaiki kurikulum.</p></div>
+  <div class="card"><h3>Klub baca berlangganan</h3><p><b>Penawaran:</b> diskusi terjadwal, panduan baca, pertemuan penulis, dan rekomendasi bacaan.</p><p><b>Mulai kecil:</b> uji satu tema dan satu kelompok kecil; pastikan biaya operasional tertutup.</p></div>
+  <div class="card"><h3>Podcast cerita lokal</h3><p><b>Penawaran:</b> episode cerita, wawancara penulis lokal, atau pembacaan karya berizin.</p><p><b>Mulai kecil:</b> produksi tiga episode pilot, uji minat pendengar, lalu pilih model sponsor/keanggotaan.</p></div>
+ </div>
+ <div class="callout"><strong>Catatan klasifikasi:</strong> Dalam kebijakan ekonomi kreatif Indonesia, penerbitan, aplikasi, film, musik, seni pertunjukan, dan subsektor terkait berada dalam ekosistem ekonomi kreatif. Namun, jangan menyimpulkan besarnya pasar atau potensi keuntungan suatu ide hanya dari label subsektor; lakukan validasi pengguna dan data pasar yang relevan.</div>
+</section>
+
+<section id="peluang">
+ <div class="section-head"><div class="kicker">Materi 04</div><h2>Identifikasi peluang bisnis literasi dan sastra</h2></div>
+ <p>Peluang bisnis bukan sekadar ide yang menarik. Peluang perlu diuji: apakah ada kelompok yang benar-benar membutuhkan, apakah solusi dapat dibuat dengan sumber daya yang tersedia, apakah pengguna bersedia membayar atau ada pihak yang mendanai, dan apakah usaha dapat berjalan secara etis serta berkelanjutan.</p>
+ <h3>Sumber peluang dalam ekosistem literasi</h3>
+ <div class="grid">
+  <div class="tile"><h3>Kebutuhan belajar</h3><p>Kesulitan menulis akademik, membaca kritis, berbicara di depan umum, atau belajar bahasa Indonesia/BIPA.</p></div>
+  <div class="tile"><h3>Kesenjangan layanan</h3><p>Wilayah atau komunitas yang belum memiliki akses mudah ke kelas, bacaan, editor, atau kegiatan sastra.</p></div>
+  <div class="tile"><h3>Identitas lokal</h3><p>Cerita rakyat, sejarah lisan, bahasa daerah, tokoh lokal, dan lokasi yang dapat dikemas menjadi produk edukatif.</p></div>
+  <div class="tile"><h3>Perubahan teknologi</h3><p>Kebutuhan konten audio, e-book, kelas daring, arsip digital, dan alat bantu produksi konten.</p></div>
+  <div class="tile"><h3>Komunitas dan pengalaman</h3><p>Permintaan terhadap ruang bertemu, diskusi buku, festival, pertunjukan, atau pengalaman sastra.</p></div>
+  <div class="tile"><h3>Kebutuhan organisasi</h3><p>UMKM, sekolah, lembaga, dan perusahaan membutuhkan naskah, materi komunikasi, pelatihan, atau dokumentasi.</p></div>
+ </div>
+ <h3>Metode identifikasi peluang: 7 langkah</h3>
+ <ol class="steps">
+  <li><b>Amati masalah.</b> Catat kesulitan atau kebutuhan spesifik yang dialami calon pengguna. Hindari asumsi seperti “semua orang butuh aplikasi membaca”.</li>
+  <li><b>Tentukan segmen pengguna.</b> Jelaskan siapa yang mengalami masalah: misalnya mahasiswa semester awal, guru bahasa, penerbit kecil, atau komunitas sastra.</li>
+  <li><b>Lakukan wawancara dan observasi.</b> Tanyakan pengalaman terakhir, cara yang sekarang digunakan, biaya/waktu yang dikeluarkan, dan hal yang belum terpenuhi.</li>
+  <li><b>Rumuskan solusi dan nilai unik.</b> Nyatakan manfaat utama, bukan hanya daftar fitur.</li>
+  <li><b>Petakan alternatif dan pesaing.</b> Bandingkan layanan serupa, solusi gratis, dan kebiasaan pengguna saat ini.</li>
+  <li><b>Uji kelayakan awal.</b> Perkirakan biaya, kemampuan tim, akses teknologi, risiko, harga yang dapat diterima, dan kemungkinan pendapatan.</li>
+  <li><b>Uji dengan produk minimum.</b> Buat versi sederhana (pilot), minta umpan balik, ukur penggunaan/pembelian, lalu putuskan perbaikan atau perubahan arah.</li>
+ </ol>
+ <h3>Alat analisis peluang sederhana</h3>
+ <div class="table-wrap"><table class="table"><thead><tr><th>Aspek</th><th>Pertanyaan pemeriksaan</th><th>Bukti yang dicari</th></tr></thead><tbody>
+ <tr><td>Masalah</td><td>Masalah apa yang cukup penting untuk diselesaikan?</td><td>Wawancara, observasi, keluhan berulang.</td></tr>
+ <tr><td>Pengguna</td><td>Siapa pengguna dan siapa pembayar?</td><td>Profil segmen, daftar calon pelanggan/mitra.</td></tr>
+ <tr><td>Solusi</td><td>Apakah solusi mudah dipahami dan berguna?</td><td>Uji coba, tanggapan pengguna, penggunaan berulang.</td></tr>
+ <tr><td>Pasar alternatif</td><td>Apa yang sudah digunakan pengguna?</td><td>Pesaing, substitusi gratis, harga pembanding.</td></tr>
+ <tr><td>Operasional</td><td>Dapatkah tim memenuhi mutu dan tenggat?</td><td>Keahlian, kapasitas, proses kerja, mitra.</td></tr>
+ <tr><td>Keuangan</td><td>Apakah pendapatan berpeluang menutup biaya?</td><td>Perkiraan biaya, harga, volume minimum, arus kas.</td></tr>
+ <tr><td>Etika dan legalitas</td><td>Apakah hak cipta, privasi, izin, dan aksesibilitas diperhatikan?</td><td>Persetujuan, lisensi, kontrak, kebijakan data.</td></tr>
+ </tbody></table></div>
+ <h3>Contoh analisis peluang: layanan penyuntingan naskah</h3>
+ <div class="card">
+  <p><span class="tag">Contoh simulasi pembelajaran</span> Angka dan situasi di bawah merupakan ilustrasi untuk latihan, bukan data pasar aktual.</p>
+  <p><b>Masalah yang akan diuji:</b> organisasi mahasiswa dan penulis pemula membutuhkan bantuan menyunting buletin, artikel populer, proposal kegiatan, atau naskah buku.</p>
+  <ul><li><b>Segmen:</b> organisasi mahasiswa, komunitas penulis, dan UMKM yang memproduksi konten.</li><li><b>Solusi awal:</b> layanan penyuntingan bahasa dan konsistensi naskah dengan batas jumlah kata, waktu pengerjaan, dan satu kali revisi.</li><li><b>Nilai:</b> naskah lebih jelas, konsisten, dan siap dipublikasikan; bukan jaminan diterima jurnal/penerbit.</li><li><b>Validasi:</b> wawancarai calon pengguna, tawarkan tiga proyek pilot, catat waktu kerja dan kepuasan.</li><li><b>Risiko:</b> revisi berulang, tenggat tidak realistis, naskah rahasia, dan ekspektasi klien di luar lingkup layanan.</li><li><b>Etika:</b> jangan menulis tugas akademik untuk diklaim sebagai karya klien; jaga kerahasiaan dokumen dan sepakati penggunaan naskah.</li></ul>
+ </div>
+ <h3>Contoh peluang bisnis dan cara mengujinya</h3>
+ <div class="table-wrap"><table class="table"><thead><tr><th>Ide</th><th>Hipotesis kebutuhan</th><th>Uji awal yang realistis</th></tr></thead><tbody>
+ <tr><td>Kelas menulis cerpen</td><td>Pemula ingin belajar teknik dan memperoleh umpan balik.</td><td>Lokakarya satu sesi; ukur pendaftaran, kehadiran, dan kesediaan ikut kelas lanjutan.</td></tr>
+ <tr><td>Audio cerita lokal</td><td>Sekolah/wisatawan membutuhkan materi cerita lokal yang mudah diakses.</td><td>Buat satu episode dengan izin narasumber; uji pada guru atau pengelola wisata.</td></tr>
+ <tr><td>Paket literasi sekolah</td><td>Guru membutuhkan aktivitas membaca yang siap digunakan.</td><td>Uji paket bacaan dan lembar aktivitas pada satu kelas dengan izin sekolah.</td></tr>
+ <tr><td>Antologi komunitas</td><td>Penulis pemula menginginkan ruang publikasi terkurasi.</td><td>Survei minat, susun ketentuan kontribusi dan biaya secara transparan, cek hak cipta.</td></tr>
+ <tr><td>Tur jejak sastra</td><td>Pengunjung tertarik pengalaman kota melalui cerita dan tokoh sastra.</td><td>Rancang rute pilot, uji dengan kelompok kecil, evaluasi keamanan dan akurasi sejarah.</td></tr>
+ </tbody></table></div>
+</section>
+
+<section id="rencana">
+ <div class="section-head"><div class="kicker">Materi 05</div><h2>Dari ide menjadi rancangan usaha</h2></div>
+ <p>Rancangan awal tidak harus berupa dokumen bisnis yang panjang. Mahasiswa dapat memulai dengan satu halaman yang menjelaskan pengguna, masalah, solusi, cara memperoleh pendapatan, biaya utama, dan bukti validasi.</p>
+ <h3>Kerangka kanvas bisnis ringkas</h3>
+ <div class="grid">
+  <div class="tile"><h3>Segmen pelanggan</h3><p>Siapa yang menggunakan atau membayar?</p></div>
+  <div class="tile"><h3>Proposisi nilai</h3><p>Masalah apa yang diselesaikan dan manfaat apa yang ditawarkan?</p></div>
+  <div class="tile"><h3>Saluran</h3><p>Bagaimana pelanggan menemukan dan memperoleh layanan?</p></div>
+  <div class="tile"><h3>Hubungan pelanggan</h3><p>Bagaimana komunikasi, dukungan, dan retensi dibangun?</p></div>
+  <div class="tile"><h3>Sumber pendapatan</h3><p>Penjualan satuan, paket, langganan, lisensi, sponsor, atau kontrak.</p></div>
+  <div class="tile"><h3>Sumber daya utama</h3><p>Keahlian, tim, perangkat, konten, hak penggunaan, dan jaringan.</p></div>
+  <div class="tile"><h3>Aktivitas utama</h3><p>Produksi, editorial, pengajaran, pemasaran, distribusi, dan layanan.</p></div>
+  <div class="tile"><h3>Mitra utama</h3><p>Penulis, ilustrator, sekolah, perpustakaan, komunitas, penerbit.</p></div>
+  <div class="tile"><h3>Struktur biaya</h3><p>Honor, produksi, platform, promosi, transportasi, lisensi, administrasi.</p></div>
+ </div>
+ <h3>Contoh hitung sederhana (simulasi)</h3>
+ <div class="card"><p>Sebuah kelas menulis daring direncanakan untuk 20 peserta. Biaya tetap penyelenggaraan diasumsikan Rp600.000 dan biaya variabel Rp20.000 per peserta. Jika harga kelas Rp60.000 per peserta:</p>
+ <ul><li>Pendapatan pada 20 peserta = 20 × Rp60.000 = <b>Rp1.200.000</b>.</li><li>Total biaya = Rp600.000 + (20 × Rp20.000) = <b>Rp1.000.000</b>.</li><li>Selisih sebelum pajak, biaya tak terduga, dan kompensasi kerja pemilik = <b>Rp200.000</b>.</li></ul>
+ <p>Dalam asumsi tersebut, titik impas jumlah peserta = biaya tetap ÷ (harga per peserta − biaya variabel per peserta) = 600.000 ÷ 40.000 = <b>15 peserta</b>.</p><p class="note">Angka ini hanya contoh aritmetika. Dalam usaha nyata, masukkan nilai waktu kerja, biaya pemasaran, biaya platform, pajak, pengembalian dana, dan biaya lain yang relevan.</p></div>
+ <h3>Etika, hak cipta, dan tanggung jawab</h3>
+ <ul><li><b>Hak cipta:</b> karya sastra, tulisan, ilustrasi, foto, musik, dan materi audio-visual dapat dilindungi hak cipta. Pastikan izin atau lisensi sebelum menggandakan, mengadaptasi, membacakan secara komersial, atau mendistribusikan karya orang lain.</li><li><b>Kontrak dan atribusi:</b> sepakati ruang lingkup jasa, honor, tenggat, revisi, kepemilikan atau lisensi hak ekonomi, serta pencantuman nama pencipta.</li><li><b>Privasi:</b> minta persetujuan sebelum merekam, memublikasikan identitas, atau menggunakan data pelanggan/narasumber.</li><li><b>AI generatif:</b> periksa akurasi, orisinalitas, bias, privasi, dan ketentuan platform. Jangan menyatakan karya sepenuhnya dibuat manusia jika prosesnya melibatkan AI secara material dan pengungkapan diperlukan.</li><li><b>Inklusivitas:</b> pertimbangkan keterbacaan, takarir, teks alternatif, akses perangkat, dan variasi kemampuan pengguna.</li><li><b>Integritas akademik:</b> layanan kebahasaan membantu memperbaiki ekspresi dan kejelasan, bukan mengambil alih tanggung jawab intelektual penulis.</li></ul>
+ <div class="callout"><strong>Landasan hukum penting:</strong> UU Nomor 28 Tahun 2014 tentang Hak Cipta melindungi ciptaan di bidang ilmu pengetahuan, seni, dan sastra. UU Nomor 3 Tahun 2017 tentang Sistem Perbukuan mengatur pelaku dan proses perbukuan, termasuk penerbitan, pencetakan, buku elektronik, distribusi, dan penggunaan. UU Nomor 24 Tahun 2009 memuat kewajiban pemerintah daerah mengembangkan, membina, dan melindungi bahasa dan sastra daerah. Lihat tautan pada bagian Referensi.</div>
+</section>
+
+<section id="kasus">
+ <div class="section-head"><div class="kicker">Materi 06</div><h2>Studi kasus dan aktivitas kelompok</h2></div>
+ <div class="card">
+  <h3>Kasus: “Ruang Cerita Kampung”</h3>
+  <p>Sekelompok mahasiswa PBSI menemukan bahwa sejumlah cerita lisan dari warga di sebuah kampung belum terdokumentasi dengan baik. Mereka ingin membuat produk literasi yang memperkenalkan cerita lokal kepada pelajar dan pengunjung. Tim memiliki kemampuan wawancara, menulis, menyunting, membuat podcast sederhana, dan membangun jejaring komunitas. Namun, mereka belum mengetahui siapa pengguna utama, bentuk produk yang paling dibutuhkan, cara memperoleh izin, dan model pendanaan yang masuk akal.</p>
+  <h4>Tugas analisis</h4>
+  <ol><li>Rumuskan masalah inti dan tentukan minimal dua segmen pengguna yang berbeda.</li><li>Ajukan dua alternatif solusi (misalnya buku cerita bergambar, audio cerita, paket pembelajaran, atau tur sastra).</li><li>Susun lima pertanyaan wawancara untuk menguji kebutuhan pengguna.</li><li>Identifikasi narasumber, pemilik pengetahuan budaya, dan pihak yang perlu dimintai persetujuan.</li><li>Rancang produk minimum yang dapat diuji dalam waktu dua minggu.</li><li>Usulkan model pendapatan atau dukungan pendanaan dan jelaskan risikonya.</li><li>Tentukan indikator keberhasilan yang dapat diamati, bukan sekadar jumlah unggahan media sosial.</li></ol>
+ </div>
+ <h3>Aktivitas proyek kelompok</h3>
+ <p>Setiap kelompok memilih satu ide usaha literasi/sastra dan menyusun presentasi singkat dengan komponen berikut:</p>
+ <ol><li>Nama dan deskripsi usaha.</li><li>Masalah dan bukti kebutuhan pengguna.</li><li>Segmen pengguna serta pembayar.</li><li>Produk/jasa dan keunikan nilai.</li><li>Pesaing atau alternatif yang sudah tersedia.</li><li>Prototipe atau contoh layanan.</li><li>Perkiraan biaya, harga, dan sumber pendapatan.</li><li>Aspek hak cipta, privasi, dan etika.</li><li>Rencana uji coba dan indikator evaluasi.</li></ol>
+ <h3>Rubrik penilaian proyek</h3>
+ <div class="table-wrap"><table class="table"><thead><tr><th>Aspek</th><th>Bobot</th><th>Indikator kinerja</th></tr></thead><tbody><tr><td>Ketepatan identifikasi masalah</td><td>20%</td><td>Masalah spesifik dan didukung bukti kebutuhan.</td></tr><tr><td>Kualitas solusi dan kreativitas</td><td>20%</td><td>Solusi relevan, jelas, dan memiliki nilai tambah.</td></tr><tr><td>Analisis pengguna dan pasar</td><td>15%</td><td>Segmen, alternatif, dan cara validasi teridentifikasi.</td></tr><tr><td>Kelayakan operasional/keuangan</td><td>20%</td><td>Sumber daya, biaya, harga, dan risiko masuk akal.</td></tr><tr><td>Etika dan tanggung jawab</td><td>15%</td><td>Hak cipta, izin, privasi, dan inklusivitas diperhatikan.</td></tr><tr><td>Komunikasi dan kolaborasi</td><td>10%</td><td>Paparan runtut, argumentatif, dan pembagian kerja jelas.</td></tr></tbody></table></div>
+</section>
+
+<section id="evaluasi">
+ <div class="section-head"><div class="kicker">Materi 07</div><h2>Evaluasi dan soal pendalaman</h2></div>
+ <h3>A. Kuis pilihan ganda</h3><p>Pilih satu jawaban yang paling tepat. Tekan tombol periksa untuk melihat skor dan pembahasan.</p>
+ <form id="quiz">
+  <div class="question" data-answer="b" data-explain="Kewirausahaan dalam Perpres 38/2026 menekankan penciptaan/pengembangan usaha yang kreatif atau inovatif, inklusif, dan berkelanjutan."><p>1. Menurut Perpres Nomor 38 Tahun 2026, kewirausahaan merupakan aktivitas untuk ....</p><label><input type="radio" name="q1" value="a"> Menjual barang sebanyak-banyaknya tanpa mempertimbangkan dampak</label><label><input type="radio" name="q1" value="b"> Menciptakan dan/atau mengembangkan usaha yang kreatif/inovatif, inklusif, dan berkelanjutan</label><label><input type="radio" name="q1" value="c"> Menjalankan pekerjaan tanpa risiko</label><label><input type="radio" name="q1" value="d"> Mengikuti usaha yang sudah ada tanpa perubahan</label><div class="feedback"></div></div>
+  <div class="question" data-answer="c" data-explain="Peluang perlu diuji melalui bukti kebutuhan, kemampuan menyediakan solusi, dan kemungkinan model usaha. Ide menarik saja belum membuktikan adanya pasar."><p>2. Langkah paling tepat sebelum mengembangkan aplikasi literasi adalah ....</p><label><input type="radio" name="q2" value="a"> Langsung membeli perangkat mahal</label><label><input type="radio" name="q2" value="b"> Membuat logo dan akun media sosial terlebih dahulu</label><label><input type="radio" name="q2" value="c"> Mengidentifikasi pengguna dan memvalidasi kebutuhan mereka</label><label><input type="radio" name="q2" value="d"> Menentukan harga setinggi mungkin</label><div class="feedback"></div></div>
+  <div class="question" data-answer="a" data-explain="Penyuntingan, proofreading, penerjemahan, dan penulisan konten merupakan contoh jasa kebahasaan."><p>3. Yang termasuk usaha jasa kebahasaan adalah ....</p><label><input type="radio" name="q3" value="a"> Proofreading dan penyuntingan naskah</label><label><input type="radio" name="q3" value="b"> Penyewaan alat olahraga</label><label><input type="radio" name="q3" value="c"> Budidaya tanaman hias</label><label><input type="radio" name="q3" value="d"> Jasa perbaikan kendaraan</label><div class="feedback"></div></div>
+  <div class="question" data-answer="d" data-explain="Risiko terukur berarti mengenali ketidakpastian, memperkirakan dampaknya, dan menguji ide dengan skala yang sesuai kemampuan."><p>4. Sikap berani mengambil risiko secara bertanggung jawab ditunjukkan dengan ....</p><label><input type="radio" name="q4" value="a"> Menggunakan seluruh tabungan tanpa riset</label><label><input type="radio" name="q4" value="b"> Mengabaikan kritik pelanggan</label><label><input type="radio" name="q4" value="c"> Meniru produk pesaing sepenuhnya</label><label><input type="radio" name="q4" value="d"> Menguji layanan dalam skala kecil dan mengevaluasi hasilnya</label><div class="feedback"></div></div>
+  <div class="question" data-answer="b" data-explain="Karya sastra dan karya kreatif lain dapat dilindungi hak cipta. Pemanfaatan komersial perlu memperhatikan izin, lisensi, dan hak pencipta."><p>5. Sebelum menjual audiobook yang membacakan novel karya orang lain, pelaku usaha harus ....</p><label><input type="radio" name="q5" value="a"> Mengganti judul novel</label><label><input type="radio" name="q5" value="b"> Memastikan hak dan izin penggunaan karya</label><label><input type="radio" name="q5" value="c"> Menghapus nama penulis</label><label><input type="radio" name="q5" value="d"> Menganggap karya daring bebas digunakan</label><div class="feedback"></div></div>
+  <div class="question" data-answer="c" data-explain="Pendapatan kelas 20 peserta adalah Rp1.200.000. Total biaya Rp1.000.000. Selisihnya Rp200.000 sebelum komponen biaya lain yang belum dihitung."><p>6. Kelas menulis memiliki 20 peserta dengan harga Rp60.000/orang. Biaya tetap Rp600.000 dan biaya variabel Rp20.000/orang. Selisih pendapatan dan biaya adalah ....</p><label><input type="radio" name="q6" value="a"> Rp100.000</label><label><input type="radio" name="q6" value="b"> Rp150.000</label><label><input type="radio" name="q6" value="c"> Rp200.000</label><label><input type="radio" name="q6" value="d"> Rp400.000</label><div class="feedback"></div></div>
+  <button class="btn" type="button" id="check">Periksa jawaban</button><button class="btn secondary" type="reset" id="reset">Ulangi kuis</button><div class="result" id="result"></div>
+ </form>
+ <h3>B. Soal uraian dan pendalaman konsep</h3>
+ <ol><li>Jelaskan perbedaan antara ide bisnis dan peluang bisnis. Berikan contoh dari bidang literasi.</li><li>Uraikan lima karakter wirausahawan yang penting bagi pengelola usaha penerbitan indie. Jelaskan alasan setiap karakter.</li><li>Bandingkan model pendapatan jasa penyuntingan naskah dengan klub baca berlangganan. Apa perbedaan biaya, pelanggan, dan risiko keduanya?</li><li>Mengapa pemahaman hak cipta penting bagi usaha sastra digital? Berikan contoh penggunaan karya yang memerlukan izin.</li><li>Jelaskan bagaimana teknologi digital dapat memperluas akses terhadap karya sastra sekaligus menimbulkan tantangan bagi pencipta.</li></ol>
+ <h3>C. Soal HOTS berbasis kasus</h3>
+ <div class="card"><b>Kasus 1 — Antologi tanpa pembeli.</b><p>Komunitas penulis menerbitkan antologi puisi dengan biaya anggota. Setelah buku terbit, sebagian besar eksemplar tidak terjual. Analisis kesalahan pada tahap identifikasi peluang, segmentasi, promosi, dan perencanaan biaya. Susun strategi perbaikan sebelum menerbitkan edisi berikutnya.</p></div>
+ <div class="card"><b>Kasus 2 — Jasa penyuntingan dan AI.</b><p>Studio editorial menggunakan AI untuk mempercepat pemeriksaan bahasa. Klien mengeluh karena hasil penyuntingan mengubah makna dan gaya penulis. Evaluasi proses kendali mutu, transparansi, tanggung jawab editor, dan perlindungan naskah. Buat prosedur kerja yang lebih etis.</p></div>
+ <div class="card"><b>Kasus 3 — Cerita rakyat menjadi produk komersial.</b><p>Sebuah tim ingin mengadaptasi cerita lisan komunitas menjadi buku bergambar dan merchandise. Analisis siapa yang perlu dilibatkan, bagaimana memastikan akurasi dan penghormatan budaya, serta bagaimana pembagian manfaat dapat dirancang secara adil.</p></div>
+ <div class="card"><b>Kasus 4 — Kelas menulis sepi peminat.</b><p>Kelas menulis kreatif memiliki materi yang baik tetapi hanya sedikit pendaftar. Rancang ulang proposisi nilai, segmen sasaran, saluran promosi, format kelas, dan cara menguji kesediaan membayar tanpa mengasumsikan penyebabnya.</p></div>
+ <h3>D. Refleksi akhir</h3>
+ <p>Jawab dengan jujur: kompetensi apa yang dapat Anda tawarkan kepada masyarakat? Masalah apa yang ingin Anda bantu selesaikan? Bukti apa yang perlu Anda kumpulkan sebelum memulai usaha?</p>
+ <textarea class="reflection" placeholder="Tuliskan refleksi dan rencana tindakan Anda..."></textarea>
+</section>
+
+<section id="referensi">
+ <div class="section-head"><div class="kicker">Bacaan lanjutan</div><h2>Daftar pustaka dan sumber tepercaya</h2></div>
+ <p>Rujukan berikut dipilih dari dokumen hukum resmi, publikasi lembaga pemerintah, dan sumber internasional. Regulasi perlu dibaca bersama perubahan dan aturan pelaksananya apabila digunakan untuk keputusan usaha nyata.</p>
+ <ol class="ref-list">
+  <li><b>Republik Indonesia.</b> (2026). <i>Peraturan Presiden Nomor 38 Tahun 2026 tentang Pengembangan Kewirausahaan Nasional.</i> JDIH Badan Pemeriksa Keuangan. <a href="https://peraturan.bpk.go.id/Details/351526/perpres-no-38-tahun-2026" target="_blank" rel="noopener">Lihat status dan dokumen resmi</a>. Landasan definisi dan arah kebijakan kewirausahaan nasional terbaru yang ditemukan untuk penyusunan modul ini.</li>
+  <li><b>Badan Pusat Statistik.</b> (2026, 3 Juli). <i>Peluncuran Statistik Ekonomi Kreatif, Komitmen Bersama Menyongsong SE2026.</i> <a href="https://www.bps.go.id/id/news/2026/07/03/920/peluncuran-statistik-ekonomi-kreatif--komitmen-bersama-menyongsong-se2026.html" target="_blank" rel="noopener">Baca publikasi BPS</a>. Menjelaskan indikator statistik ekonomi kreatif yang mencakup PDB, ekspor, dan tenaga kerja.</li>
+  <li><b>Republik Indonesia.</b> (2014). <i>Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta.</i> JDIH Badan Pemeriksa Keuangan. <a href="https://peraturan.bpk.go.id/Details/38690/uu-no-28-tahun-2014" target="_blank" rel="noopener">Baca regulasi</a>.</li>
+  <li><b>Republik Indonesia.</b> (2017). <i>Undang-Undang Nomor 3 Tahun 2017 tentang Sistem Perbukuan.</i> JDIH Badan Pemeriksa Keuangan. <a href="https://peraturan.bpk.go.id/Details/37640/uu-no-3-tahun-2017" target="_blank" rel="noopener">Baca regulasi</a>.</li>
+  <li><b>Republik Indonesia.</b> (2009). <i>Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan.</i> Naskah pada portal peraturan BPK. <a href="https://peraturan.bpk.go.id/Download/27970/UU%20Nomor%2024%20Tahun%202009.pdf" target="_blank" rel="noopener">Baca naskah UU</a>. Lihat khusus ketentuan pengembangan, pembinaan, dan pelindungan bahasa dan sastra daerah.</li>
+  <li><b>UNESCO.</b> (2022). <i>Re|Shaping Policies for Creativity: Addressing Culture as a Global Public Good.</i> UNESCO. <a href="https://www.unesco.org/reports/reshaping-creativity/2022/en/download-report" target="_blank" rel="noopener">Akses laporan</a>. Konteks kebijakan budaya dan sektor kreatif, termasuk perubahan digital.</li>
+  <li><b>UNESCO.</b> (n.d.). <i>Digital technologies in the culture sector.</i> <a href="https://www.unesco.org/en/mondiacult/digital-technologies-culture-sector" target="_blank" rel="noopener">Baca ringkasan UNESCO</a>. Membahas peluang dan tantangan transformasi digital pada sektor budaya.</li>
+ </ol>
+ <div class="callout"><strong>Catatan ketelitian sumber:</strong> Perpres 2/2022 sering muncul dalam materi kewirausahaan lama, tetapi modul ini mengutamakan Perpres 38/2026 yang tercatat berlaku sejak 2 Juli 2026. Data pasar, tarif jasa, dan contoh angka dalam modul tidak diklaim sebagai statistik aktual; contoh tersebut ditandai sebagai simulasi dan harus divalidasi dengan riset lokal.</div>
+</section>
+<div class="footer">Pengantar Kewirausahaan: Bahasa, Sastra, dan Literasi · Dr. Ifit Novita Sari, S. Sos., M. Pd. · PBSI FKIP Universitas Islam Malang<br>Palet visual: maroon dan cream · Modul pembelajaran mandiri</div>
+</main>
+<script>
+(function(){
+ const form=document.getElementById('quiz');
+ const qs=[...form.querySelectorAll('.question')];
+ const result=document.getElementById('result');
+ document.getElementById('check').addEventListener('click',()=>{
+  let score=0,answered=0;
+  qs.forEach(q=>{
+   const chosen=q.querySelector('input:checked'),fb=q.querySelector('.feedback');
+   fb.style.display='block';
+   if(chosen) answered++;
+   if(chosen && chosen.value===q.dataset.answer){score++;fb.className='feedback correct';fb.textContent='Benar. '+q.dataset.explain;}
+   else {fb.className='feedback incorrect';fb.textContent=(chosen?'Belum tepat. ':'Belum dijawab. ')+q.dataset.explain;}
+  });
+  result.style.display='block';
+  result.textContent='Skor Anda: '+score+' dari '+qs.length+' ('+Math.round(score/qs.length*100)+'%). Terjawab '+answered+' dari '+qs.length+' soal. Pelajari pembahasan untuk memperkuat pemahaman.';
+  result.scrollIntoView({behavior:'smooth',block:'center'});
+ });
+ form.addEventListener('reset',()=>{
+  setTimeout(()=>{qs.forEach(q=>{const fb=q.querySelector('.feedback');fb.style.display='none';fb.textContent='';});result.style.display='none';},0);
+ });
+ const links=[...document.querySelectorAll('.sidebar nav a')];
+ const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}});
+ },{rootMargin:'-20% 0px -65% 0px'});
+ sections.forEach(s=>observer.observe(s));
+})();
+</script>
+</body>
+</html>
